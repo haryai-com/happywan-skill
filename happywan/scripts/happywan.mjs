@@ -19,7 +19,7 @@
 //   --edit                  change the first --ref-video (its length follows the input)
 //   --extend                continue the first --ref-video
 //   --video-seconds <n>     the input videos' total length, when ffprobe isn't there to read it
-//   --out <dir>             default ./out
+//   --out <dir|file.mp4>    default ./out
 //   --estimate              print the settings and the estimated price, then stop (nothing is submitted)
 //   --yes                   skip the price line's 3 second pause
 // Limits (lengths, reference counts) and prices are read from HaryAI's
@@ -30,7 +30,7 @@ import { execFileSync } from "node:child_process";
 import { createWriteStream } from "node:fs";
 import { mkdir, readFile } from "node:fs/promises";
 import { homedir } from "node:os";
-import { extname, join } from "node:path";
+import { dirname, extname, join } from "node:path";
 import { Readable } from "node:stream";
 import { pipeline } from "node:stream/promises";
 
@@ -195,8 +195,9 @@ if (t.task_status !== "SUCCEEDED") {
 }
 
 // The link needs no key and expires after 24 hours.
-await mkdir(o.out, { recursive: true });
-const file = join(o.out, `${id}.mp4`);
+// --out is a folder, or a file name ending in .mp4.
+const file = o.out.endsWith(".mp4") ? o.out : join(o.out, `${id}.mp4`);
+await mkdir(dirname(file), { recursive: true });
 for (let i = 0; ; i++) {
   try {
     const video = await fetch(t.video_url);
