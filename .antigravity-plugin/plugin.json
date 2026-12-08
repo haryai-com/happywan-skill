@@ -1,0 +1,26 @@
+{
+  "name": "haryai-happywan",
+  "displayName": "HappyWan by HaryAI",
+  "description": "Make videos with HappyWan, Alibaba's newest video model: up to 45 s with sound, reference images and videos, edit and extend, 8% off via HaryAI.",
+  "version": "1.0.0",
+  "logo": "assets/logo.png",
+  "author": {
+    "name": "HaryAI (JustOG, Inc.)",
+    "url": "https://haryai.com"
+  },
+  "homepage": "https://haryai.com",
+  "license": "MIT",
+  "keywords": [
+    "happywan",
+    "wan",
+    "alibaba",
+    "video generation",
+    "text to video",
+    "ai video"
+  ],
+  "suggestedPrompts": [
+    "Make a 30 second vertical clip of a street market at dusk, one continuous shot",
+    "Keep these two characters the same across three shots",
+    "Extend this clip by 10 seconds"
+  ]
+}

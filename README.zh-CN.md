@@ -12,10 +12,19 @@ Claude Code：
 
 ```sh
 git clone https://github.com/haryai-com/happywan-skill /tmp/happywan-skill
-cp -r /tmp/happywan-skill/happywan ~/.claude/skills/
+cp -r /tmp/happywan-skill/skills/happywan ~/.claude/skills/
 ```
 
-Codex：同样的做法，放进 `~/.codex/skills/`。其他能加载 skill 的 Agent（Cursor、Gemini CLI、OpenCode、Hermes Agent、OpenClaw 等）：放进它读取 skill 的文件夹，很多都读 `~/.agents/skills/`。
+Codex：同样的做法，放进 `~/.codex/skills/`。
+
+Gemini CLI（安装时会让你填 key）或 Antigravity：
+
+```sh
+gemini extensions install https://github.com/haryai-com/happywan-skill
+agy plugin install https://github.com/haryai-com/happywan-skill
+```
+
+其他能加载 skill 的 Agent（Cursor、OpenCode、Hermes Agent、OpenClaw 等）：把 `skills/happywan` 复制到它读取 skill 的目录，很多都读 `~/.agents/skills/`。
 
 然后把 key 交给它，key 在 [HaryAI 账户页](https://haryai.com/zh/dashboard?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill) 复制。桌面应用不读 shell 配置文件里的 `export`，所以要把 key 存在 Agent 自己保存配置的地方，名字叫 `HARYAI_KEY`（Codex 是 `~/.codex/config.toml` 的 `[shell_environment_policy.set]`，Claude Code 是 `~/.claude/settings.json` 的 `env`），或者把 key 单独存成一个文本文件 `~/.haryai/key`（Windows 上是 `%USERPROFILE%\.haryai\key`，文件名后面不要带 `.txt`）。
 

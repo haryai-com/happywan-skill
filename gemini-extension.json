@@ -1,0 +1,13 @@
+{
+  "name": "haryai-happywan",
+  "version": "1.0.0",
+  "description": "Make videos with HappyWan, Alibaba's newest video model: up to 45 s with sound, reference images and videos, edit and extend, 8% off via HaryAI.",
+  "settings": [
+    {
+      "name": "HaryAI API key",
+      "description": "Your key from https://haryai.com/en/dashboard. The skill also reads it from ~/.haryai/key.",
+      "envVar": "HARYAI_KEY",
+      "sensitive": true
+    }
+  ]
+}
