@@ -59,4 +59,4 @@ Paid from your HaryAI balance per second of video, at 8% off Alibaba's price: 48
 - [plugins](https://github.com/haryai-com/plugins): the HaryAI plugin for Claude Code and Codex, every video, image and chat model
 - API reference: [docs/video.md](https://haryai.com/docs/video.md#happywan)
 
-MIT. Prices as of 2026-12-08.
+MIT. Prices as of 2026-12-09.
