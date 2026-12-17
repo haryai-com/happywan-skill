@@ -2,7 +2,7 @@
 
 [English](README.md)
 
-装上这个 skill，Claude Code 或 Codex 就能用阿里最新的视频模型 HappyWan 做视频，通过 [HaryAI](https://haryai.com/zh/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill) 调用，价格是阿里官方价 92 折。用大白话说想要什么，agent 会自己写提示词、先报价、再通过 HappyWan API 提交任务、等结果、把 mp4 存下来。不用开阿里云账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。
+装上这个 skill，Claude Code 或 Codex 就能用阿里最新的视频模型 HappyWan 做视频，通过 [HaryAI](https://haryai.com/zh/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill) 调用，价格是阿里官方价 75 折。用大白话说想要什么，agent 会自己写提示词、先报价、再通过 HappyWan API 提交任务、等结果、把 mp4 存下来。不用开阿里云账号。HaryAI 是超创、AI 导演和独立开发者的模型超市，视频、图片和对话模型都比官方价便宜。
 
 能做的事：一次最长生成 45 秒带声音的视频，文生视频，指定首帧和尾帧，一个任务最多给 50 张参考图、10 段参考视频和 10 段音频（一共 70 份），让角色和商品在每个镜头里保持一致，还能修改你给的视频，或者把它往后延长。
 
@@ -50,7 +50,7 @@ node ~/.claude/skills/happywan/scripts/happywan.mjs "她转过身笑了" --first
 
 ## 费用
 
-按视频秒数从 HaryAI 余额扣费，价格是阿里官方价 92 折：480p 每秒 $0.046，720p 每秒 $0.092（阿里官方价 $0.1），1080p 每秒 $0.184，跟画面比例无关。给它拿来修改、延长或者参考的视频，也按秒数用同样的单价计费。生成声音不另外收钱。失败或审核没过的任务全额退款。在 Claude Code 里用这个 skill，Claude 照常用你自己的订阅，只有视频从 HaryAI 扣费。全部价格见 [HappyWan API](https://haryai.com/zh/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill)。
+按视频秒数从 HaryAI 余额扣费，价格是阿里官方价 75 折：480p 每秒 $0.038，720p 每秒 $0.075（阿里官方价 $0.1），1080p 每秒 $0.15，跟画面比例无关。给它拿来修改、延长或者参考的视频，也按秒数用同样的单价计费。生成声音不另外收钱。失败或审核没过的任务全额退款。在 Claude Code 里用这个 skill，Claude 照常用你自己的订阅，只有视频从 HaryAI 扣费。全部价格见 [HappyWan API](https://haryai.com/zh/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill)。
 
 ## 相关
 
@@ -59,4 +59,4 @@ node ~/.claude/skills/happywan/scripts/happywan.mjs "她转过身笑了" --first
 - [plugins](https://github.com/haryai-com/plugins)：Claude Code 和 Codex 用的 HaryAI 插件，视频、图片和对话模型都能用
 - 接口文档：[docs/video.md](https://haryai.com/docs/video.md#happywan)
 
-MIT 许可。价格截至 2026-12-16。
+MIT 许可。价格截至 2026-12-17。

@@ -28,7 +28,7 @@ Every run costs money from the user's HaryAI balance, so nothing is submitted un
 3. On "Generate", run the command with `--yes`.
 4. For more than one clip, estimate each, ask once with the total.
 
-How the price works: per second of video it makes, at the output resolution's price, in any ratio (480p $0.046, 720p $0.092, 1080p $0.184 a second on the public price list). Any video you give it is billed by its seconds too, at the same price. The script reads the input videos' length with ffprobe; without ffprobe, pass `--video-seconds <total>` or the quote is an upper bound. When submitting, the stated duration is held from the balance (45 s for `-1`), plus 45 s when a video is given; the charge settles to the real seconds. A failed task is refunded in full.
+How the price works: per second of video it makes, at the output resolution's price, in any ratio (480p $0.038, 720p $0.075, 1080p $0.15 a second on the public price list). Any video you give it is billed by its seconds too, at the same price. The script reads the input videos' length with ffprobe; without ffprobe, pass `--video-seconds <total>` or the quote is an upper bound. When submitting, the stated duration is held from the balance (45 s for `-1`), plus 45 s when a video is given; the charge settles to the real seconds. A failed task is refunded in full.
 
 Pick the cheapest setting that fits: `480p` to try an idea or a prompt, `720p` for most uses, `1080p` for the final cut. Default length 5 seconds; don't make a clip longer than the request needs. Vertical for phones: `--ratio 9:16`.
 

@@ -2,7 +2,7 @@
 
 [中文](README.zh-CN.md)
 
-A skill that lets Claude Code or Codex make videos with HappyWan, Alibaba's newest video model, at 8% off Alibaba's official price through [HaryAI](https://haryai.com/en/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill). Ask for a clip in plain words; the agent writes the prompt, quotes the price, submits the task through the HappyWan API, waits and saves the mp4. No Alibaba Cloud account needed. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices.
+A skill that lets Claude Code or Codex make videos with HappyWan, Alibaba's newest video model, at 25% off Alibaba's official price through [HaryAI](https://haryai.com/en/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill). Ask for a clip in plain words; the agent writes the prompt, quotes the price, submits the task through the HappyWan API, waits and saves the mp4. No Alibaba Cloud account needed. HaryAI is the model store for builders, AI filmmakers and dreamers, with video, image and chat models below their official prices.
 
 What it can do: up to 45 seconds with sound in one take, text to video, a first and last frame, up to 50 reference images, 10 reference videos and 10 audio clips in one task (70 in all) to keep characters and products the same, and editing or extending a video you give it.
 
@@ -50,7 +50,7 @@ node ~/.claude/skills/happywan/scripts/happywan.mjs "She turns and smiles" --fir
 
 ## Cost
 
-Paid from your HaryAI balance per second of video, at 8% off Alibaba's price: 480p $0.046 a second, 720p $0.092 (Alibaba's price $0.1), 1080p $0.184, in any aspect ratio. A video you give it to edit, extend or follow is billed by its seconds at the same price. Sound costs nothing extra. A failed or moderated task is refunded. Using the skill in Claude Code still runs on your own Claude plan; only the video is paid from HaryAI. All prices: [HappyWan API](https://haryai.com/en/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill).
+Paid from your HaryAI balance per second of video, at 25% off Alibaba's price: 480p $0.038 a second, 720p $0.075 (Alibaba's price $0.1), 1080p $0.15, in any aspect ratio. A video you give it to edit, extend or follow is billed by its seconds at the same price. Sound costs nothing extra. A failed or moderated task is refunded. Using the skill in Claude Code still runs on your own Claude plan; only the video is paid from HaryAI. All prices: [HappyWan API](https://haryai.com/en/happywan?utm_source=github&utm_medium=readme&utm_campaign=happywan-skill).
 
 ## Related
 
@@ -59,4 +59,4 @@ Paid from your HaryAI balance per second of video, at 8% off Alibaba's price: 48
 - [plugins](https://github.com/haryai-com/plugins): the HaryAI plugin for Claude Code and Codex, every video, image and chat model
 - API reference: [docs/video.md](https://haryai.com/docs/video.md#happywan)
 
-MIT. Prices as of 2026-12-16.
+MIT. Prices as of 2026-12-17.
